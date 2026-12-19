@@ -1,6 +1,6 @@
 cask "wattson" do
-  version "2.8.1"
-  sha256 "de39485117483f8a009e13a8b91bed701039bb2ba2ddb4e640ed3245b3786231"
+  version "2.9"
+  sha256 "0ca27e5a813cab1dc67ffaff0b61f1705136287218d461176be8e46233ba934b"
 
   url "https://github.com/TheFilipcom4607/wattson/releases/download/v#{version}/Wattson-#{version}.dmg"
   name "Wattson"
